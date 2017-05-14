@@ -1,6 +1,6 @@
 # INTRODUCTION SECTION
 
-### What, Why, How and When?
+## What, Why, How and When?
 
 **What?**    
 
