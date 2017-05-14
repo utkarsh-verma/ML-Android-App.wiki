@@ -1,4 +1,4 @@
-Proposed sections in the app for first phase - 
+Proposed sections in the app for _first phase_ - 
       
 - Introduction
 - Supervised Learning
