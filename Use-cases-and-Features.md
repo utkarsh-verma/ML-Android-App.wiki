@@ -14,7 +14,7 @@ make a about section of the app
 
 ## Use cases         
 
-1. Accessing an algorithm's implementations      
+### 1. Accessing an algorithm's implementations      
 Goal - to access an algorithm's implementations      
 Scope - User interacting with the system      
 Level - User level      
@@ -37,7 +37,7 @@ Exception -
 - The user will be displayed a message saying 'please check your network connection'      
 - Also, in the centre of the screen there will be a refresh button which the user can click to reload the content after the network connection is active        
 
-2. Playing with the algorithm      
+### 2. Playing with the algorithm      
 Goal - To tweak the algorithm's parameters and play with it       
 Scope - User interacting with the main application       
 Level - User level     
@@ -57,7 +57,7 @@ Steps -
 Exceptions - 
 The user changes the parameters and graphs do not update - display a message that 'we are unable to update the graph right now, please try in sometime'      
 
-3. Bookmarking an algorithm      
+### 3. Bookmarking an algorithm      
 Goal - to bookmark an algorithm     
 Scope - System and user      
 Level - User level       
@@ -70,7 +70,7 @@ Steps -
 - The user touches the bookmark button in the algorithm screen      
 - The system adds the bookmark to the bookmark list       
 
-4. Displaying the implementations in a particular algorithm with a chosen dataset      
+### 4. Displaying the implementations in a particular algorithm with a chosen dataset      
 Goal - change the parameters by choosing a different dataset      
 Scope - System      
 Level - System     
