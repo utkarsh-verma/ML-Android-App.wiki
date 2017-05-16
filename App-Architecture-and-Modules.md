@@ -5,7 +5,8 @@
 
 ## Tools and External Libraries       
 
-- App Development - Android SDK, Android Studio     
+- App Development - Android SDK, Android Studio      
+- Async - RxJava   
 - ML Library/framework - Weka       
 - Version Control and branching - Git and Gitflow       
 - Documentation - Github Wiki      
