@@ -98,10 +98,33 @@ We can derive this structure by clustering the data based on relationships among
 
 **Clustering** - take a collection of 1000000 different genes and find a way to automatically group these genes into groups that are somehow similar or related by different variables such as lifespans, locations, roles and so on.      
 
-**Non-clustering** - The ‘Cocktail party’ algorithm allows you to find structure in a chaotic environment (i.e. finding individual voices and music from a mesh of sounds captured by different mics in a cocktail party). This has applications in active noise cancelling microphones in smartphones. Check on your phone, if your phone has 2 microphones then your phone supports active noise cancelling. This means even if you are in a noisy environment your caller will only listen to your voice and your phone will cancel out the background noise.        
+**Non-clustering** - The ‘Cocktail party’ algorithm allows you to find structure in a chaotic environment (i.e. finding individual voices and music from a mesh of sounds captured by different mics in a cocktail party). This has applications in active noise cancelling microphones in smartphones. Check on your phone, if your phone has 2 microphones then your phone supports active noise cancelling. This means even if you are in a noisy environment your caller will only listen to your voice and your phone will cancel out the background noise.              
 
 
 
+# RESOURCES SECTION      
+
+## Blogs     
+
+## Online Courses     
+
+## Online Competitions      
+
+## Notable Scientists    
+
+## Twitter Accounts to follow    
+
+## Facebook and Google Groups to join     
+
+## Softwares/Packages/Frameworks/Programming Languages    
+
+## Where to get help?     
+
+## Videos to watch     
+
+## Notable Conferences    
+
+## Books to read    
 
 
    
