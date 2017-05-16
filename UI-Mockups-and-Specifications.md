@@ -27,7 +27,7 @@
 
 ![](http://i.imgur.com/SN01zRd.png)     
 
-- Every algorithm detail section will have three buttons at the right corner -              
+Every algorithm detail section will have three buttons at the right corner -              
 - bookmarks button - for adding bookmark        
 - lightning button - to quickly access only the algorithm details(this is for experienced ML engineers who just want to see the formulas of the algo and dont want to play around)        
 - detail button - which shows the algorithm with all the details and tweak settings such as text box and sliders to play around with the algorithm.(this is for amateur ML engineers who want to play and experiment with the algo)        
