@@ -104,27 +104,52 @@ We can derive this structure by clustering the data based on relationships among
 
 # RESOURCES SECTION      
 
-## Blogs     
+## Blogs           
+- KDNuggets
+- Machine learning mastery     
 
-## Online Courses     
 
-## Online Competitions      
+## Online Courses           
+- Stanford Machine learning course on Coursera by Andrew NG     
+- Caltech Learning from data course on edX by Yaser Abu-Mostafa      
+- Machine Learning lectures on videolectures.net     
 
-## Notable Scientists    
+## Online Competitions         
+- Kaggle      
+- Hackerearth        
+
+## Notable Scientists      
+- Andrew NG     
+- Tom M. Mitchell    
+- Sebastian Thrun      
+  
 
 ## Twitter Accounts to follow    
 
 ## Facebook and Google Groups to join     
 
-## Softwares/Packages/Frameworks/Programming Languages    
+## Softwares/Packages/Frameworks/Programming Languages        
+- Languages - R, Python, Java     
+- Scikit Learn - ML library for Python      
+- Octave and Matlab for fast prototyping      
+- BigML     
+- Weka for Java    
+- Tensorflow by Google      
 
 ## Where to get help?     
 
 ## Videos to watch     
 
-## Notable Conferences    
+## Notable Conferences       
+- International Conference on Machine Learning (ICML)      
+- Conference on Neural Information Processing (NIPS)       
+- Annual Conference on Learning theory (COLT)       
 
-## Books to read    
+## Books to read         
+- Introduction to statistical learning     
+- Elements of statistical learning      
+- Pattern Recognition      
+
 
 
    
