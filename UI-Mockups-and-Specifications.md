@@ -25,9 +25,9 @@
 
 - Every algorithm details screen will have a persistent bar at the top which will let the user choose from three datasets    
 
-![](http://i.imgur.com/ar0FRHh.png)       
+![](http://i.imgur.com/SN01zRd.png)     
 
 - Every algorithm detail section will have three buttons at the right corner - bookmark, lightning button to quickly access only the algorithm implementation details and a detail button which shows the algorithm with all the details and tweak settings such as text box and sliders to play around with the algorithm.        
 
-![](http://i.imgur.com/ar0FRHh.png)
+![](http://i.imgur.com/SmUXKSS.png)
 
