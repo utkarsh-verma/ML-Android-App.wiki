@@ -1,4 +1,5 @@
-## Phase 1
+## Phase 1       
+![](http://i.imgur.com/Zd4vuoT.png)
 
 ### Version 0.1 - 15 days
 Only the first topic "Introduction" and "Resources" section.    
