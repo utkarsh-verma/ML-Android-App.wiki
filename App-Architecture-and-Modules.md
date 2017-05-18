@@ -9,11 +9,19 @@ Read more about Clean architecture [here](https://8thlight.com/blog/uncle-bob/20
  
 
 
-## App Modules     
+## App Modules             
+- Bookmarks Manager - to create and access bookmarks    
+- Content Manager - to show list and details of content      
+- Algorithm Manager - to display algorithm detail and algorithm summary     
+- Parameter Manager - to handle algorithm parameter change by user       
+- Dataset Manager - to handle the fetch and change of dataset      
+- Graph Manager - to handle the real time update of graph      
+- Search - Google In Apps to handle search 
 
 ## Tools and External Libraries       
 
-- App Development - Android SDK, Android Studio      
+- App Development - Android SDK, Android Studio       
+- Search - Google In Apps   
 - Async - RxJava   
 - ML Library/framework - Weka        
 - Graph Library - **to be decided**
