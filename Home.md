@@ -1,4 +1,12 @@
-Welcome to the ML-Android-App wiki!    
+Welcome to the ML-Android-App wiki!           
+
+Table of contents -       
+- [Features and use cases](https://github.com/utkarsh-verma/ML-Android-App/wiki/Use-cases-and-Features)         
+- [Phase 1 proposed sections](https://github.com/utkarsh-verma/ML-Android-App/wiki/Proposed-sections)        
+- [Release cycle](https://github.com/utkarsh-verma/ML-Android-App/wiki/Release-cycle)        
+- [UI Mockups and Specifications](https://github.com/utkarsh-verma/ML-Android-App/wiki/UI-Mockups-and-Specifications)       
+- [Architecture and Modules](https://github.com/utkarsh-verma/ML-Android-App/wiki/App-Architecture-and-Modules)       
+- [App Content](https://github.com/utkarsh-verma/ML-Android-App/wiki/App-Content) 
 
 ## App Objective -
 
