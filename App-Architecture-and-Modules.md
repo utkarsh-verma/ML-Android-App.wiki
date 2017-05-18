@@ -1,4 +1,12 @@
-## Architecture            
+## Architecture        
+The app uses [MVP Clean ](https://github.com/googlesamples/android-architecture/tree/todo-mvp-clean/)  architecture.       
+![](https://raw.githubusercontent.com/wiki/googlesamples/android-architecture/images/mvp-clean.png)         
+
+![](https://8thlight.com/blog/assets/posts/2012-08-13-the-clean-architecture/CleanArchitecture-5c6d7ec787d447a81b708b73abba1680.jpg)    
+
+Read more about Clean architecture [here](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)     
+
+ 
 
 
 ## App Modules     
