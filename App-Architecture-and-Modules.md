@@ -4,7 +4,7 @@ The app uses [MVP Clean ](https://github.com/googlesamples/android-architecture/
 
 ![](https://8thlight.com/blog/assets/posts/2012-08-13-the-clean-architecture/CleanArchitecture-5c6d7ec787d447a81b708b73abba1680.jpg)    
 
-Read more about Clean architecture [here](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)     
+Read more about [Clean Architecture](https://8thlight.com/blog/uncle-bob/2012/08/13/the-clean-architecture.html)     
 
  
 
