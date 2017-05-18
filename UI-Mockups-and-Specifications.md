@@ -1,6 +1,40 @@
 ## User Interface    
 
-### Specifications     
+### Specifications         
+
+The application has 8 screens -      
+
+1. Home screen     
+2. Topic List         
+3. Topic Description      
+4. Algorithm Full Description  
+5. Algorithm Quick Summary    
+6. Bookmarks List      
+7. Search Results      
+8. Contribute     
+9. About       
+        
+- ### Home Screen      
+The home screen is the landing page of the app          
+
+![](http://i.imgur.com/mjYkcsD.png)     
+
+- ### Topic List      
+![](http://i.imgur.com/zXaOOfp.png)       
+
+- ### Topic Description     
+![](http://i.imgur.com/zXaOOfp.png)      
+
+- ### Algorithm Full Description     
+![](http://i.imgur.com/CFcLfSH.png)       
+
+- ### Algorithm Summary     
+![](http://i.imgur.com/n47S8LX.png)      
+
+- ### Bookmarks List    
+![](http://i.imgur.com/2dfcJoU.png)      
+
+## GENERAL
 
 - Every screen will have a persistent navigation bar with home and bookmarks button at the bottom        
 
