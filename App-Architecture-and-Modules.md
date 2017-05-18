@@ -15,7 +15,8 @@ Read more about Clean architecture [here](https://8thlight.com/blog/uncle-bob/20
 
 - App Development - Android SDK, Android Studio      
 - Async - RxJava   
-- ML Library/framework - Weka       
+- ML Library/framework - Weka        
+- Graph Library - _**to be decided** _
 - Version Control and branching - Git and Gitflow       
 - Documentation - Github Wiki      
 - Continuous Integration - Jenkins       
