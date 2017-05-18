@@ -2,7 +2,7 @@
 
 ### Specifications         
 
-The application has 8 screens -      
+The application has 9 screens -      
 
 1. Home screen     
 2. Topic List         
