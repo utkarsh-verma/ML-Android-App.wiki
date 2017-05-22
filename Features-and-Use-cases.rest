@@ -87,3 +87,126 @@ Steps -
 - The graphs also update in realtime with the chosen dataset      
 
 Exceptions - if the updation does not happen then display a message 'please try again in sometime'    
+
+******************************************************************************************************
+
+
+
+
+
+Use Case -	
+
+Read and Understand the ML Algorithm
+
+Actor	
+User <Any ML Enthusiast>
+
+
+Use case Overview 	User opens the app. User wants to read an algorithm specified in the list. User reads the algorithm. Bookmark it for later viewing. Users views the implementation details of the algorithm. User interacts with the algorithm, and plays with data.
+
+Use-case -1 	
+User wants to understand ML algorithm from start to end.
+
+Subject Area 	
+Education
+
+Trigger 	1.	Doubts for an algorithm
+2.	To have a quick look at the implementation details of an algorithm
+
+Pre-Condition-1	
+Device is connected to the Internet (through mobile data / WIFI )
+Pre-Condition-2	Different Algorithms are listed in the App
+BASIC FLOW :	
+Description 	This scenario describes the situation where users 
+1.	Reads
+2.	Understands 
+3.	Quick Look at the implementation details
+4.	Bookmarks the Algorithm
+This is the main success scenario.
+1.	User opens the app
+2.	User selects an algorithm.
+3.	User starts reading the algorithm
+4.	User understands the mathematical formula associated with the algorithm 
+5.	User learns about the different datasets provided in the app 
+6.	User selects the desired data set provided in the app
+7.	User uses that data set, and interacts with the algorithmic implementations by changing/tweaking the values of parameters.
+8.	User goes to “Only the implementation details” section to have a quick look at all the formulas, and parameter.
+9.	User now, bookmarks the algorithm for future visits.
+10.	User switches the screen while reading from mobile app to desktop screen.
+11.	User goes back to the main screen to find another algorithm to learn.
+Termination Outcome	1.	User understood the desired algorithm.
+2.	Users got, hands on implementation details of the desired algorithm.
+ALTERNATIVE FLOW
+2A	User selects an algorithm.
+
+Description 	This scenario describes the situation where users uses “search function” of the app
+To search for specific algorithm, or scroll through list provided.
+2A.1	The user opens the app
+2A.2	User is shown the home screen with a search bar at top
+2A.3	The user enters the search term and clicks enter
+2A.4	The system searches the term and lists the most relevant result
+2A.5	The user clicks on the desired result
+2A.6	The clicked result is presented to the user
+Failure Condition	Algorithm not found in the app.
+Termination Outcome	User found specific algorithm through search functionality.
+	
+ALTERNATIVE FLOW
+3A and 7A	User starts reading & interacting/playing with the desired algorithm
+Description	This scenario describes the situation where user reads the algorithm which includes
+1.	What
+2.	How
+3.	Why of the algorithm
+4.	Mathematical Formulas
+5.	Graph 
+6.	Editable Parameters 
+A.	The user opens the app and accesses a particular algorithm
+B.	With the algorithm details on the screen, the user scrolls down and is shown a graph with the default dataset
+C.	A particular set of parameters in the algorithm are also presented with an option to tweak those parameters
+D.	The user changes the dataset and parameters.
+E.	When the user tweaks the parameters of the algorithm which are then reflected on the graph and other details such as cost function, thetas, etc.
+Failure Condition	The algorithm implementation details do not load.
+Termination Outcome	The user is able to tweak all the parameters of the algorithm and the graphs updates in real time.
+	
+ALTERNATIVE FLOW
+7B	Displaying the implementations in a particular algorithm with a chosen dataset
+Description	This scenario describes the situation where user changes the parameters by choosing a different dataset.
+7B.1	The user opens a particular algorithm in the app.
+7B.2	The implementation details are presented with the default dataset.
+7B.3	The user is shown an option of three datasets to choose.
+7B.4	The user chooses the dataset.
+7B.5	Automatically all the details of the algorithm is updated with the chosen dataset
+7B.6	The graphs also update in real-time with the chosen dataset.
+Failure Condition 	The user is unable to change the parameters of the algorithm, the user clicks on alternative dataset
+Termination Outcome	User selected desired dataset from the app and the implementation details automatically changed when the alternate dataset was chosen.
+	
+ALTERNATIVE FLOW
+8A	
+User wants to see only the implementation details of the desired algorithm 
+Description 	This scenario describes the situation where user goes to “Only Implementation Section” in the app. This section will include 
+
+<Implementation Details>
+1.	Cost Function
+2.	Thetas
+3.	Optimizations etc. …
+<Quick look in to algorithms formulas and implemented methods>
+
+8A.1	User access the desired algorithm
+8A.2	User goes to the <summary-only implementation section> of the app
+8A.3	User reads the formulas.
+8A.4	User have a quick look at the details of the algorithm, without reading the whole algorithm<other detailed section>.
+Failure condition	The user unable to load the details of the app.<Refresh the app or check connectivity>
+Termination Outcome	User got a quick look at the implementation details of the algorithm
+	
+ALTERNATIVE FLOW 
+9	User wants to bookmark an algorithm.
+Description 	This scenario describes the situation where user bookmarks the algorithm and revisits it using the bookmarks section in the app.
+9B.1	The user opens the app and navigates to the algorithm to be bookmarked
+9B.2	The user touches the bookmark button in the algorithm screen
+9B.3	The system adds the bookmark to the bookmark list
+9B.4    User visits the bookmark section in the app
+9B.5	User selects the desired bookmark from the list
+9B.6	User is redirected to the bookmarked algorithm
+Failure condition	Bookmark could not be created
+Termination Outcome	Bookmark created for the algorithm and added to the bookmarks list
+	
+
